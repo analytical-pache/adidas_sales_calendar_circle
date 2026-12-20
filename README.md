@@ -2,7 +2,7 @@
 
 A calendar circle chart of one year of Adidas US sales, built in Tableau.
 
-![Calendar Circle](images/calendar-circle.png)
+![Calendar Circle](images/calendar_circle.png)
 
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/gloria.pacheco/viz/Sales_17961750392800/Dashboard1)**
 
